@@ -1,0 +1,11 @@
+{
+  "version": "53.1.46.1226",
+  "channel": "JMInnovator25/kwaderno-updates",
+  "name": "kwaderno-update-53.1.46.1226.kwu",
+  "size": 6904830,
+  "sha256": "2518d91c4b3c6d3df002af6e2120d9bee43043c6e064a4a57b3bcf2cbadab63d",
+  "built": "2026-12-21T03:53:39.754Z",
+  "notes": "Kwaderno Classroom — Sprint 10 Update\nWorking version 53.1.46.1226\n- E-Record improvements — Manual Term Average entry for supported grading policies.\n- Teacher Files integration — Save E-Records and Class Summary workbooks directly into class folders.\n- Kindergarten E-Record — School-year developmental ratings, narrative observations and Excel export.\n- Secure HTTPS startup — Improved certificate validation, approval and recovery.\n- Session security — Fresh sign-in when Classroom starts after the previous host closes.\n- Signed updates — Official GitHub update channel with offline USB update support.\n",
+  "release": "https://github.com/JMInnovator25/kwaderno-updates/releases/tag/v53.1.46.1226",
+  "asset": "https://github.com/JMInnovator25/kwaderno-updates/releases/download/v53.1.46.1226/kwaderno-update-53.1.46.1226.kwu"
+}
